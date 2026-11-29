@@ -18,5 +18,15 @@
   "held_hours": 13.9,
   "pnl_usd": -76.064589,
   "reason": "TP/SL (see pnl sign)"
+ },
+ {
+  "side": "short",
+  "entry_px": 0.002677,
+  "sz": 186776,
+  "opened_ts": 1795783528,
+  "closed_ts": 1795980302,
+  "held_hours": 54.7,
+  "pnl_usd": -2.4445680000000003,
+  "reason": "TIME"
  }
 ]

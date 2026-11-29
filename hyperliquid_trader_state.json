@@ -1,11 +1,5 @@
 {
- "position": {
-  "side": "short",
-  "entry_px": 0.002677,
-  "sz": 186776,
-  "opened_ts": 1795783528,
-  "signal_id": "2h-bearish2-1795744800"
- },
+ "position": null,
  "acted": [
   "2h-bullish2-1789149600",
   "2h-bearish2-1789711200",
@@ -15,5 +9,5 @@
   "2h-bullish2-1794376800",
   "2h-bearish2-1795744800"
  ],
- "last_price": 0.00249
+ "last_price": 0.002694
 }
